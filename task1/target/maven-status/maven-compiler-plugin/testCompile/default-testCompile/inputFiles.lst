@@ -1,0 +1,5 @@
+/root/work/final/cucumber-cart/src/test/java/shop/runner/RunCucumberTest.java
+/root/work/final/cucumber-cart/src/test/java/shop/steps/CartSteps.java
+/root/work/final/cucumber-cart/src/test/java/shop/steps/Hooks.java
+/root/work/final/cucumber-cart/src/test/java/shop/steps/ParameterTypes.java
+/root/work/final/cucumber-cart/src/test/java/shop/steps/World.java
