@@ -1,4 +1,4 @@
-# CSE482 Lab Project
+# AST Lab Project
 
 Automated Software Testing, lab project (Fall/Spring 2026). Three tasks, done as a Cucumber/BDD suite, a Cypress E2E suite, and a DVWA SQL injection walkthrough.
 
